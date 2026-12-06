@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linux Ops Toolkit | 作品集展示</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #34d399;
+      --code-bg: #0b1120;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(52, 211, 153, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+      color: #f8fafc;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin-bottom: 32px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: var(--accent);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+      margin-bottom: 24px;
+    }
+
+    .section h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      color: #f8fafc;
+    }
+
+    pre {
+      margin: 0;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      overflow-x: auto;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Linux Operations &amp; Shell Automation</span>
+      <h1>Linux Ops Toolkit</h1>
+      <p class="subtitle">整合主機巡檢報告、日誌關鍵字過濾與終端機互動腳本的維運練習作品集。</p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>health_report.sh</h2>
+        <p>彙整磁碟（df -h）、記憶體（free -h）、網路（ip a）與日誌異常（ERROR / WARN），輸出純文字與 HTML 報告。</p>
+      </div>
+      <div class="card">
+        <h2>linux_quiz_game.sh</h2>
+        <p>互動式 Linux 指令快問快答，複習常見維運指令、輸出重導向與終端機操作觀念。</p>
+      </div>
+      <div class="card">
+        <h2>tic_tac_toe_ai.sh</h2>
+        <p>終端機井字棋人機對戰，運用陣列、函式與條件判斷實作致勝、防守與搶位邏輯。</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>快速執行指令</h2>
+      <pre><code>bash scripts/health_report.sh
+cat report.txt
+bash scripts/linux_quiz_game.sh
+bash scripts/tic_tac_toe_ai.sh</code></pre>
+    </div>
+
+    <footer>
+      Built with HTML &amp; CSS on Linux · Hosted on GitHub
+    </footer>
+  </div>
+</body>
+</html>
